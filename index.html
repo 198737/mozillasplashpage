@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mozilla Splash Page - Sandhra</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Animated Splash Screen -->
+    <div class="splash">
+        <h1 class="name">SANDHRA</h1> <!-- Your Name Added -->
+        <h1 class="logo">Mozilla</h1>
+        <p class="tagline">Internet for people, not profit</p>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content">
+        <header>
+            <h1>Welcome to Mozilla</h1>
+            <p>Building a better internet for everyone.</p>
+        </header>
+
+        <section>
+            <h2>Who We Are</h2>
+            <p>
+                Mozilla is a global community creating open-source products
+                that put privacy, security, and people first.
+            </p>
+        </section>
+
+        <section>
+            <h2>Our Products</h2>
+            <ul>
+                <li>Firefox Browser</li>
+                <li>Mozilla VPN</li>
+                <li>Firefox Monitor</li>
+                <li>MDN Web Docs</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Explore More</h2>
+<section class="flashcards-section">
+    <h2>Mozilla Flashcards</h2>
+    <div class="flashcards-container">
+        <div class="flashcard">
+            <div class="front">What is Mozilla?</div>
+            <div class="back">A global community creating open-source products.</div>
+        </div>
+        <div class="flashcard">
+            <div class="front">Name a Mozilla product.</div>
+            <div class="back">Firefox Browser, Mozilla VPN, MDN Web Docs, etc.</div>
+        </div>
+        <div class="flashcard">
+            <div class="front">Mozilla's tagline?</div>
+            <div class="back">Internet for people, not profit.</div>
+        </div>
+    </div>
+</section>
+ss
+            <a href="https://www.mozilla.org" target="_blank">
+                Visit Mozilla Official Site
+            </a>
+        </section>
+
+        <footer>
+            <p>© 2026 Mozilla Splash Page</p>
+        </footer>
+    </div>
+<script>
+const cards = document.querySelectorAll('.flashcard');
+
+cards.forEach(card => {
+  card.addEventListener('click', () => {
+    card.classList.toggle('flipped');
+  });
+});
+</script>
+
+</body>
+</html>
